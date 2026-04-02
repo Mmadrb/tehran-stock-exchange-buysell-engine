@@ -1,4 +1,4 @@
-# TSE Signal Engine
+# Tehran Stock Exchange BUY/SELL Engine
 
 ## Overview
 
@@ -7,7 +7,7 @@ This project provides a robust signal engine for the Tehran Stock Exchange (TSE)
 ## ساختار پروژه (Project Structure)
 
 ```
-tse-signal-engine/
+tehran-stock-exchange-buysell-engine/
 ├── main.py                          # Entry point for the FastAPI application (uvicorn)
 ├── api.py                           # Defines FastAPI endpoints and handles CORS
 ├── requirements.txt                 # Python dependencies
